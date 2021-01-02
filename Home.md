@@ -11,8 +11,11 @@ Los datos que recoge el dataset nos informan de datos médicos en el momento del
 
 José Luis Rivas Calduch y Mariano Jiménez Barca
 
-## Ficheros de código fuente
+## Código fuente
 * **scr/heart_failure.Rmd:** Rmd en R de la práctica.  
+
+## Dataset
+* **Create heart_failure_clinical_records_dataset.csv
 
 ## Documento PDF
 * **doc/heart_failure.pdf:** Documento pdf con el contenido del proyecto 
