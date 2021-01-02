@@ -15,7 +15,7 @@ José Luis Rivas Calduch y Mariano Jiménez Barca
 * **scr/heart_failure.Rmd:** Rmd en R de la práctica.  
 
 ## Dataset
-* **Create heart_failure_clinical_records_dataset.csv
+* **Create heart_failure_clinical_records_dataset.csv**
 
 ## Documento PDF
 * **doc/heart_failure.pdf:** Documento pdf con el contenido del proyecto 
