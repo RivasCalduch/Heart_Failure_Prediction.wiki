@@ -22,9 +22,9 @@ José Luis Rivas Calduch y Mariano Jiménez Barca
 
 ## Recursos
 
-Subirats Maté, Laila; Pérez Trenard, Diego O.; Calvo González, Mireia (2019) Introducción al ciclo de la vida de los datos. UOC.
-Subirats Maté, Laila; Calvo González, Mireia (2019) Web scraping. UOC.
-Subirats Maté, Laila; Pérez Trenard, Diego O.; Calvo González, Mireia (2019) Introducción a limpieza y análisis de los datos. UOC.
-Hernández Orallo, José; Ramirez Quintana, M José; Ferri Ramírez, Cesar (2004) Introducción a la Minería de Datos. PEARSON.
-Gironés Roig, Jordi; Casas Roma, Jordi; Minguillon Alfonso, Julia; Caichuelas Quiles, Ramon (2017) Minería de datos: Modelos y algoritmos. UOC.
-Guillén Estany, Montserrat; Alonso Alonso, María Teresa (2020) Modelos de Regresión Logística. UOC.
+* **Subirats Maté, Laila; Pérez Trenard, Diego O.; Calvo González, Mireia** (2019) Introducción al ciclo de la vida de los datos. UOC.
+* **Subirats Maté, Laila; Calvo González, Mireia** (2019) Web scraping. UOC.
+* **Subirats Maté, Laila; Pérez Trenard, Diego O.; Calvo González, Mireia** (2019) Introducción a limpieza y análisis de los datos. UOC.
+* **Hernández Orallo, José; Ramirez Quintana, M José; Ferri Ramírez, Cesar** (2004) Introducción a la Minería de Datos. PEARSON.
+* **Gironés Roig, Jordi; Casas Roma, Jordi; Minguillon Alfonso, Julia; Caichuelas Quiles, Ramon** (2017) Minería de datos: Modelos y algoritmos. UOC.
+* **Guillén Estany, Montserrat; Alonso Alonso, María Teresa** (2020) Modelos de Regresión Logística. UOC.
